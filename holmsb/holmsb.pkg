@@ -1,4 +1,34 @@
-D 'vuong': Performs Vuong (1989 Econometrica) test comparing (possibly) non-nested linear regression specifications Use vuong With STATA 19
+D 'holmsb': Multiple hypothesis testing adjustment using Holm step-down algorithm Use holmsb With STATA 19
 D
-F vuong.ado
-F vuong.hlp
+F _eststo.ado
+F _eststo.hlp
+F estadd.ado
+F estadd.hlp
+F estout.ado
+F estout.hlp
+F estpost.ado
+F estpost.hlp
+F eststo.ado
+F eststo.hlp
+F esttab.ado
+F esttab.hlp
+F holmsb.ado
+F holmsb.sthlp
+F metaparm.ado
+F metaparm.sthlp
+F metaparm_content_opts.sthlp
+F metaparm_outdest_opts.sthlp
+F metaparm_resultssets.sthlp
+F parmby.ado
+F parmby.sthlp
+F parmby_only_opts.sthlp
+F parmcip.ado
+F parmcip.sthlp
+F parmcip_opts.sthlp
+F parmest.ado
+F parmest.sthlp
+F parmest_ci_opts.sthlp
+F parmest_outdest_opts.sthlp
+F parmest_resultssets.sthlp
+F parmest_varadd_opts.sthlp
+F parmest_varmod_opts.sthlp
